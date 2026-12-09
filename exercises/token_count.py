@@ -73,3 +73,63 @@ context_limit = model_info.input_token_limit
 usage_percentage = (long_text_tokens / context_limit) * 100
 
 print(f"Context window usage: {usage_percentage:.6f}%")
+
+
+model = "gemini-3.5-flash-lite"
+
+resume = """
+Candidate: Alex Morgan
+
+Professional Summary:
+Python Backend Developer with 2 years of experience
+building REST APIs and backend applications.
+
+Technical Skills:
+Python, FastAPI, Flask, PostgreSQL, MySQL,
+SQLAlchemy, Git, Docker, Linux.
+
+Work Experience:
+Python Developer - ABC Technologies
+January 2024 - Present
+
+- Developed REST APIs using FastAPI.
+- Created database models using SQLAlchemy.
+- Integrated PostgreSQL with backend applications.
+- Fixed bugs and improved API performance.
+- Collaborated with developers using Git.
+
+Education:
+Bachelor of Technology in Computer Science, 2023.
+
+Projects:
+- Developed a job application management API.
+- Built CRUD operations for candidate and job records.
+"""
+
+prompt = """
+You are a recruitment assistant.
+
+Summarize the candidate's resume.
+Include:
+1. Professional experience
+2. Technical skills
+3. Education
+4. Projects
+
+Use only information present in the resume.
+Do not invent or assume any information.
+"""
+
+resume_tokens = client.models.count_tokens(
+    model=model,
+    contents=resume
+).total_tokens
+
+prompt_tokens = client.models.count_tokens(
+    model=model,
+    contents=prompt
+).total_tokens
+
+print("\nResume tokens:", resume_tokens)
+print("Prompt tokens:", prompt_tokens)
+print("Total input tokens:", resume_tokens + prompt_tokens)
