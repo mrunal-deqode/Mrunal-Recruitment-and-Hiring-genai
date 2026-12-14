@@ -1,0 +1,202 @@
+[
+    {
+        "resume_id": 1,
+        "resume_type": "normal",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.49,
+        "input_tokens": 265,
+        "output_tokens": 103,
+        "total_tokens": 368,
+        "summary": "**Candidate Summary \u2013 Aarav Sharma**\n\n- **Experience:** 3\u202fyears as a Python Developer at TechNova.  \n- **Technical Skills:** Python, FastAPI, PostgreSQL, REST APIs, Git.  \n- **Education:** B.Tech in Computer Science.  \n- **Projects:** Developed REST APIs for an employee management system.  \n\n*No additional information provided.*"
+    },
+    {
+        "resume_id": 1,
+        "resume_type": "normal",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.56,
+        "input_tokens": 265,
+        "output_tokens": 169,
+        "total_tokens": 434,
+        "summary": "**Candidate Summary \u2013 Aarav Sharma**\n\n- **Experience:** 3\u202fyears as a Python Developer at TechNova.  \n- **Technical Skills:** Python, FastAPI, PostgreSQL, REST APIs, Git.  \n- **Education:** B.Tech in Computer Science (institution, graduation year, and location not provided).  \n- **Projects:** Developed REST APIs for an employee management system.  \n\n*Missing information:* Specific dates for education, details of the B.Tech institution, any additional certifications, and further project or work details are not provided."
+    },
+    {
+        "resume_id": 2,
+        "resume_type": "typos",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.67,
+        "input_tokens": 265,
+        "output_tokens": 245,
+        "total_tokens": 510,
+        "summary": "**Candidate Summary \u2013 Riya Patel**\n\n- **Experience:** 2\u202fyears as a Java developer.  \n- **Technical Skills:** Java, Spring\u202fBoot, MySQL, REST\u202fAPI.  \n- **Education:** B.E. in Computer Engineering.  \n- **Project:** Developed an employee leave management system.  \n\n*No additional details provided.*"
+    },
+    {
+        "resume_id": 2,
+        "resume_type": "typos",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.98,
+        "input_tokens": 265,
+        "output_tokens": 220,
+        "total_tokens": 485,
+        "summary": "**Candidate Summary \u2013 Riya Patel**\n\n- **Experience:** 2\u202fyears as a Java developer. (No specific dates, company name, or location provided.)  \n- **Technical Skills:** Java, Spring\u202fBoot, MySQL, REST API.  \n- **Education:** B.E. in Computer Engineering. (Graduation year and institution not provided.)  \n- **Projects:** Developed an employee leave management system. (Details such as scope, technologies used, or outcomes not provided.)  \n\n*Missing information:* employment dates/company, graduation year/institution, project specifics, and any additional certifications or soft\u2011skill details."
+    },
+    {
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.31,
+        "input_tokens": 255,
+        "output_tokens": 92,
+        "total_tokens": 347,
+        "summary": "**Candidate Summary \u2013 Karan Mehta**\n\n- **Experience:** 4\u202fyears as a Data Analyst.  \n- **Technical Skills:** SQL, Python, Excel, Power\u202fBI.  \n- **Projects:** Developed sales dashboards and automated monthly reporting processes.  \n- **Education:** Not provided."
+    },
+    {
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.58,
+        "input_tokens": 255,
+        "output_tokens": 100,
+        "total_tokens": 355,
+        "summary": "**Candidate Summary \u2013 Karan Mehta**\n\n- **Experience:** 4\u202fyears as a Data Analyst.  \n- **Technical Skills:** SQL, Python, Excel, Power\u202fBI.  \n- **Projects:** Developed sales dashboards and automated monthly reporting processes.  \n- **Education:** Not provided."
+    },
+    {
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.72,
+        "input_tokens": 258,
+        "output_tokens": 297,
+        "total_tokens": 555,
+        "summary": "**Candidate Summary \u2013 Neha Verma**\n\n- **Experience:** Fresher (no prior work experience).  \n- **Education:** B.Sc. in Computer Science, expected 2026.  \n- **Technical Skills:** Python, SQL, HTML, CSS.  \n- **Projects:** Developed a student\u2011management application using Python and SQLite.  \n\n*Missing details:* No additional work experience, certifications, or other projects are provided."
+    },
+    {
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.79,
+        "input_tokens": 258,
+        "output_tokens": 168,
+        "total_tokens": 426,
+        "summary": "**Candidate Summary \u2013 Neha Verma**\n\n- **Experience:** Fresher (no prior professional experience listed).  \n- **Technical Skills:** Python, SQL, HTML, CSS.  \n- **Education:** B.Sc. in Computer Science, expected/completed in 2026.  \n- **Projects:** Developed a student management application using Python and SQLite.  \n\n**Missing Information:** No details on internships, certifications, work history, or additional projects."
+    },
+    {
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.59,
+        "input_tokens": 280,
+        "output_tokens": 145,
+        "total_tokens": 425,
+        "summary": "**Candidate Summary \u2013 Vikram\u202fSingh**\n\n- **Experience:** 9\u202fyears in software development, progressing from Software Engineer to Senior Developer and Technical Lead.  \n- **Technical Skills:** Java, Spring\u202fBoot, Microservices, Kafka, Docker, AWS, PostgreSQL.  \n- **Key Projects:** Banking transaction platform, payment processing system, customer onboarding platform.  \n- **Education:** B.Tech in Information Technology.  \n\n*All information is taken directly from the resume; no additional details are provided.*"
+    },
+    {
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 1.46,
+        "input_tokens": 280,
+        "output_tokens": 250,
+        "total_tokens": 530,
+        "summary": "**Candidate Summary \u2013 Vikram Singh**\n\n- **Experience:** 9\u202fyears in software development, having held positions as Software Engineer, Senior Developer, and Technical Lead. (Specific dates, employers, and locations: *Not provided*.)\n\n- **Technical Skills:** Java, Spring\u202fBoot, Microservices, Kafka, Docker, AWS, PostgreSQL. (Proficiency levels and certifications: *Not provided*.)\n\n- **Key Projects:**  \n  1. Banking transaction platform  \n  2. Payment processing system  \n  3. Customer onboarding platform  \n  (Project scopes, durations, and outcomes: *Not provided*.)\n\n- **Education:** B.Tech in Information Technology. (Institution, graduation year, and any honors: *Not provided*.)\n\n- **Additional Information:** No inconsistencies detected in the provided data. All other details (e.g., soft skills, languages, publications) are *Not provided*."
+    },
+    {
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.48,
+        "input_tokens": 265,
+        "output_tokens": 149,
+        "total_tokens": 414,
+        "summary": "**Candidate Summary \u2013 Ananya Rao**\n\n- **Experience**: 5\u202fyears as a Backend Developer at CloudWorks, responsible for developing backend services, maintaining APIs, fixing production issues, and collaborating with the development team.  \n- **Education**: B.E. in Information Technology.  \n- **Technical Skills**: Not provided.  \n- **Projects**: Not provided."
+    },
+    {
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.71,
+        "input_tokens": 265,
+        "output_tokens": 142,
+        "total_tokens": 407,
+        "summary": "**Candidate Summary \u2013 Ananya Rao**\n\n- **Experience:** 5\u202fyears as a Backend Developer at CloudWorks. Responsibilities included developing backend services, maintaining APIs, fixing production issues, and collaborating with the development team.  \n- **Technical Skills:** Not provided.  \n- **Education:** B.E. in Information Technology.  \n- **Projects:** Not provided.  \n\n*All information is taken directly from the resume; no assumptions have been made.*"
+    },
+    {
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.54,
+        "input_tokens": 267,
+        "output_tokens": 300,
+        "total_tokens": 567,
+        "summary": "**Candidate Summary \u2013 Mohan Kumar**\n\n- **Experience**  \n  - *Developer, ByteSoft* (2022\u2013present) \u2013 API development with"
+    },
+    {
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 1.05,
+        "input_tokens": 267,
+        "output_tokens": 300,
+        "total_tokens": 567,
+        "summary": "**Candidate Summary**\n\n- **Experience**\n  - **ByteSoft** \u2013 Developer (2022\u202f\u2013\u202fPresent)  \n    - Worked on APIs using Python, FastAPI, and SQL.  \n  - **CodeLab** \u2013 Intern (2021\u202f\u2013\u202f2022)  \n    - Internship details not provided.\n\n- **Technical Skills**\n  - Python, FastAPI, SQL.  \n  - Additional skills not provided.\n\n- **Education**\n  - Bachelor of Computer Applications (BCA), completed in 2021.  \n  - Institution and GPA not provided.\n\n- **Projects**\n  - Inventory tracking application (details not provided).\n\n- **Missing Information**\n  - Specific responsibilities and achievements at ByteSoft and CodeLab.  \n  - Project description, technologies used, and outcomes.  \n  - Location, certifications, and any other relevant experience."
+    },
+    {
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.57,
+        "input_tokens": 280,
+        "output_tokens": 138,
+        "total_tokens": 418,
+        "summary": "**Candidate Summary \u2013 Priya Nair**\n\n- **Experience:** 3\u202fyears as a Full Stack Developer.  \n- **Technical Skills:** JavaScript, React, Node.js, MongoDB, Python.  \n- **Education:** B.Tech in Information Technology.  \n- **Projects:**  \n  - Recruitment portal  \n  - E\u2011commerce platform  \n  - Inventory management system  \n  - Employee dashboard  \n  (Worked on frontend components, backend APIs, and database integration.)  \n\n*All information provided; no additional details available.*"
+    },
+    {
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.82,
+        "input_tokens": 280,
+        "output_tokens": 208,
+        "total_tokens": 488,
+        "summary": "**Candidate Summary \u2013 Priya Nair**\n\n- **Experience:** 3\u202fyears as a Full\u202fStack Developer. (Company names, locations, and exact dates not provided)  \n- **Technical Skills:** JavaScript, React, Node.js, MongoDB, Python.  \n- **Education:** B.Tech in Information Technology. (Graduation year and institution not provided)  \n- **Projects:** Developed a recruitment portal, an e\u2011commerce platform, an inventory management system, and an employee dashboard, handling frontend components, backend APIs, and database integration.  \n\n**Missing Information:** Company details, employment dates, institution name, graduation year, and any certifications or additional qualifications are not provided."
+    },
+    {
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.55,
+        "input_tokens": 273,
+        "output_tokens": 167,
+        "total_tokens": 440,
+        "summary": "**Candidate Summary \u2013 Rahul Joshi**\n\n- **Experience**  \n  - Python Developer, DataBridge (2021\u20112024)  \n  - Software Engineer, AppWorks (2023\u20112025)  \n  *Note: The employment periods overlap (2023\u20112024).*\n\n- **Technical Skills**  \n  Python, Django, PostgreSQL, REST APIs\n\n- **Education**  \n  B.Tech in Computer Science, 2022\n\n- **Projects**  \n  Not provided\n\n---"
+    },
+    {
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.76,
+        "input_tokens": 273,
+        "output_tokens": 263,
+        "total_tokens": 536,
+        "summary": "**Candidate Summary \u2013 Rahul Joshi**\n\n- **Experience**\n  - *Python Developer, DataBridge* \u2013 2021\u202fto\u202f2024  \n    - Worked with Python, Django, PostgreSQL, and REST APIs.  \n  - *Software Engineer, AppWorks* \u2013 2023\u202fto\u202f2025  \n    - Also focused on Python, Django, PostgreSQL, and REST APIs.  \n\n  *Note: The two roles overlap (2023\u20112024), which is an inconsistency in the dates provided.*\n\n- **Technical Skills**\n  - Programming: Python  \n  - Frameworks: Django  \n  - Databases: PostgreSQL  \n  - APIs: REST API development  \n\n- **Education**\n  - B.Tech in Computer Science, completed in 2022.  \n\n- **Projects**\n  - Not provided.  \n\n- **Other Information**\n  - Location, certifications, and additional details are not provided."
+    },
+    {
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "model": "openai/gpt-oss-20b",
+        "latency_seconds": 0.37,
+        "input_tokens": 225,
+        "output_tokens": 150,
+        "total_tokens": 375,
+        "summary": "**Candidate Summary \u2013 Sneha**\n\n- **Name:** Sneha  \n- **Role:** Python Developer  \n- **Experience:** 2 years  \n\n**Technical Skills:** Not provided  \n**Education:** Not provided  \n**Projects:** Not provided  \n\n*No additional details were included in the resume.*"
+    },
+    {
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "model": "openai/gpt-oss-120b",
+        "latency_seconds": 0.62,
+        "input_tokens": 225,
+        "output_tokens": 126,
+        "total_tokens": 351,
+        "summary": "**Candidate Summary**\n\n- **Name:** Sneha  \n- **Title/Role:** Python Developer  \n- **Professional Experience:** 2\u202fyears (as a Python developer)  \n\n**Technical Skills:** Not provided  \n\n**Education:** Not provided  \n\n**Relevant Projects:** Not provided  \n\n*All information is taken directly from the supplied resume; missing details are noted accordingly.*"
+    }
+]
