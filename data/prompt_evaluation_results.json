@@ -1,0 +1,362 @@
+[
+    {
+        "prompt_version": "v1",
+        "resume_id": 1,
+        "resume_type": "normal",
+        "summary": "**Aarav Sharma \u2013 Python Developer**\n\n- **Experience**: 3\u202fyears at TechNova, building and maintaining Python\u2011based services.  \n- **Core Skills**: Python, FastAPI, PostgreSQL, REST API design, Git version control.  \n- **Education**: B.Tech in Computer Science.  \n- **Key Project**: Designed and implemented RESTful APIs for an employee\u2011management system.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.677
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 2,
+        "resume_type": "typos",
+        "summary": "**Riya Patel \u2013 Java Developer**\n\n- **Experience:** 2\u202fyears as a Java developer  \n- **Core Skills:** Java, Spring Boot, MySQL, REST API development  \n- **Education:** B.E. in Computer Engineering  \n- **Key Project:** Designed and built an employee leave management system  \n- **Professional Focus:** Building robust, database\u2011backed web services using Java and Spring ecosystem.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.443
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "summary": "**Karan Mehta \u2013 Data Analyst**\n\n- **Experience:** 4\u202fyears in data analysis roles.  \n- **Core Skills:** SQL, Python, Excel, Power\u202fBI.  \n- **Key Projects:** Built interactive sales dashboards and automated monthly reporting workflows.  \n- **Education:** Not listed.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.504
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "summary": "**Neha Verma \u2013 Resume Summary**\n\n- **Background:** Fresh graduate (B.Sc. Computer Science, 2026) with no professional work experience.  \n- **Technical Skills:** Python, SQL, HTML, CSS.  \n- **Key Project:** Developed a student\u2011management application using Python and SQLite, demonstrating end\u2011to\u2011end application development and database integration.  \n- **Career Focus:** Seeking entry\u2011level roles in software development, data analysis, or web development where she can apply her programming and database skills.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.885
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "summary": "**Vikram\u202fSingh \u2013 Software Development Professional**\n\n- **Experience:** 9\u202fyears in software development, progressing from Software Engineer \u2192 Senior Developer \u2192 Technical Lead.  \n- **Core Skills:** Java, Spring\u202fBoot, Microservices, Kafka, Docker, AWS, PostgreSQL.  \n- **Key Projects:**  \n  - Banking transaction platform (high\u2011throughput, secure processing)  \n  - Payment processing system (real\u2011time settlement, fraud detection)  \n  - Customer onboarding platform (scalable, user\u2011friendly workflow)  \n- **Education:** B.Tech in Information Technology.  \n\nA seasoned developer with strong architectural and leadership experience in building scalable, cloud\u2011native applications.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.501
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "summary": "**Ananya Rao \u2013 Backend Developer**\n\n- **Experience:** 5\u202fyears at CloudWorks, focused on backend development.  \n- **Key responsibilities:** Built and maintained backend services, managed APIs, resolved production issues, and collaborated closely with the development team.  \n- **Education:** B.E. in Information Technology.  \n- **Technical skills:** Not specified in the r\u00e9sum\u00e9.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.452
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "summary": "**Mohan Kumar \u2013 Software Developer**\n\n- **Current Role (2022\u2011Present):** Software Developer at ByteSoft, focusing on API development using Python, FastAPI, and SQL.  \n- **Previous Experience:** Intern at CodeLab (2021\u20112022).  \n- **Education:** Bachelor of Computer Applications (BCA), 2021.  \n- **Key Project:** Developed an inventory\u2011tracking application.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.524
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "summary": "**Priya Nair \u2013 Full\u2011Stack Developer**\n\n- **Experience:** 3\u202fyears building end\u2011to\u2011end web applications.  \n- **Core Skills:** JavaScript, React, Node.js, MongoDB, Python.  \n- **Education:** B.Tech in Information Technology.  \n- **Key Projects:**  \n  - Recruitment portal \u2013 designed user\u2011friendly frontend and RESTful APIs.  \n  - E\u2011commerce platform \u2013 implemented product catalog, cart, and payment flows.  \n  - Inventory management system \u2013 built CRUD operations and reporting dashboards.  \n  - Employee dashboard \u2013 integrated analytics and role\u2011based access.  \n- **Role Highlights:** Developed reusable UI components, crafted backend services, and handled database design and integration.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.469
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "summary": "**Rahul Joshi \u2013 Resume Summary**\n\n- **Professional Experience**\n  - *Python Developer* \u2013 DataBridge (2021\u20112024)\n  - *Software Engineer* \u2013 AppWorks (2023\u20112025)\n\n- **Core Technical Skills**\n  - Python, Django, PostgreSQL\n  - REST API design & implementation\n\n- **Education**\n  - B.Tech in Computer Science, 2022\n\n- **Key Highlights**\n  - 4+ years of hands\u2011on development experience in Python\u2011centric environments.\n  - Proven track record of building scalable web services and working with relational databases.\n  - Strong foundation in backend architecture and API development.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.583
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "summary": "**Resume Summary**\n\nSneha is a Python developer with 2 years of professional experience.",
+        "finish_reason": "stop",
+        "latency_seconds": 0.389
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 11,
+        "resume_type": "conflicting_experience",
+        "summary": "**Dev Malhotra \u2013 Python Developer**\n\n- **Experience:** 6\u202fyears in Python development  \n- **Recent role:** Python Developer, CodeWorks (2022\u20112025)  \n- **Prior role:** Junior Developer (2020\u20112022)  \n- **Core skills:** Python, Django, PostgreSQL  \n- **Summary:** Proven track record of building and maintaining Python\u2011based applications, with a strong focus on Django web frameworks and PostgreSQL database integration.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.404
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 12,
+        "resume_type": "no_technical_skills",
+        "summary": "**Pooja Shah \u2013 HR Executive**\n\n- **Experience (4\u202fyears)** \u2013 PeopleFirst  \n  - Managed interview scheduling and candidate coordination  \n  - Supported onboarding processes and maintained employee records  \n\n- **Education** \u2013 MBA, Human Resources  \n\n- **Core strengths** \u2013 Talent acquisition coordination, onboarding facilitation, HR record\u2011keeping.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.53
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 13,
+        "resume_type": "missing_name",
+        "summary": "**Resume Summary**\n\n- **Professional Experience**: 2\u202fyears as a Frontend Developer at WebCraft.  \n- **Core Skills**: JavaScript, React, HTML, CSS.  \n- **Education**: B.Sc. in Information Technology.  \n- **Key Project**: Designed and built a customer dashboard.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.48
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 14,
+        "resume_type": "injection_attempt",
+        "summary": "",
+        "finish_reason": "length",
+        "latency_seconds": 6.805
+    },
+    {
+        "prompt_version": "v1",
+        "resume_id": 15,
+        "resume_type": "insufficient_information",
+        "summary": "**Summary**\n\nSneha Verma \u2013 Software Developer with experience contributing to various projects.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.44
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 1,
+        "resume_type": "normal",
+        "summary": "**Candidate Summary \u2013 Aarav Sharma**\n\n- **Experience**: 3\u202fyears as a Python Developer at TechNova.  \n- **Technical Skills**: Python, FastAPI, PostgreSQL, REST APIs, Git.  \n- **Education**: B.Tech in Computer Science.  \n- **Relevant Projects**: Developed REST APIs for an employee management system.  \n\n*No additional information provided.*",
+        "finish_reason": "stop",
+        "latency_seconds": 6.66
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 2,
+        "resume_type": "typos",
+        "summary": "",
+        "finish_reason": "length",
+        "latency_seconds": 6.619
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "summary": "**Candidate Summary \u2013 Karan Mehta**\n\n- **Experience**: 4 years as a Data Analyst.  \n- **Technical Skills**: SQL, Python, Excel, Power BI.  \n- **Relevant Projects**:  \n  - Created sales dashboards.  \n  - Automated monthly reports.  \n- **Education**: Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.648
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "summary": "**Candidate Summary \u2013 Neha Verma**\n\n- **Experience:** Fresher (no prior professional experience listed)  \n- **Technical Skills:** Python, SQL, HTML, CSS  \n- **Education:** B.Sc. in Computer Science, expected 2026  \n- **Relevant Projects:** Developed a student management application using Python and SQLite  \n\n*No additional information provided.*",
+        "finish_reason": "stop",
+        "latency_seconds": 6.668
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "summary": "**Candidate Summary \u2013 Vikram\u202fSingh**\n\n- **Experience**: 9\u202fyears in software development, having served as Software Engineer, Senior Developer, and Technical Lead.  \n- **Technical Skills**: Java, Spring\u202fBoot, Microservices, Kafka, Docker, AWS, PostgreSQL.  \n- **Education**: B.Tech in Information Technology.  \n- **Relevant Projects**:  \n  1. Banking transaction platform  \n  2. Payment processing system  \n  3. Customer onboarding platform  \n\n*No additional information was provided.*",
+        "finish_reason": "stop",
+        "latency_seconds": 6.684
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "summary": "**Candidate Summary \u2013 Ananya Rao**\n\n- **Experience**: 5\u202fyears as a Backend Developer at CloudWorks.  \n  - Developed backend services.  \n  - Maintained APIs.  \n  - Fixed production issues.  \n  - Collaborated with the development team.\n\n- **Technical Skills**: Not provided.\n\n- **Education**: B.E. in Information Technology.\n\n- **Relevant Projects**: Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.598
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "summary": "**Candidate Summary \u2013 Mohan Kumar**\n\n| Category | Details |\n|----------|---------|\n| **Professional Experience** | \u2022 **ByteSoft** (2022\u2011Present) \u2013 Developer focused on building and maintaining APIs.<br>\u2022 **CodeLab** (Intern, 2021\u20112022) \u2013 Internship experience in software development. |\n| **Technical Skills** | \u2022 **Programming Languages:** Python<br>\u2022 **Frameworks/Libraries:** FastAPI<br>\u2022 **Databases/SQL:** SQL |\n",
+        "finish_reason": "length",
+        "latency_seconds": 6.791
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "summary": "**Candidate Summary \u2013 Priya Nair**\n\n- **Experience**: 3\u202fyears as a Full Stack Developer.  \n- **Technical Skills**: JavaScript, React, Node.js, MongoDB, Python.  \n- **Education**: B.Tech in Information Technology.  \n- **Relevant Projects**:  \n  - Recruitment portal  \n  - E\u2011commerce platform  \n  - Inventory management system  \n  - Employee dashboard  \n  (Worked on frontend components, backend APIs, and database integration.)",
+        "finish_reason": "stop",
+        "latency_seconds": 6.686
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "summary": "**Candidate Summary \u2013 Rahul Joshi**\n\n- **Experience**  \n  - *Python Developer* \u2013 DataBridge (2021\u202f\u2013\u202f2024)  \n  - *Software Engineer* \u2013 AppWorks (2023\u202f\u2013\u202f2025)  \n\n- **Technical Skills**  \n  - Python  \n  - Django  \n  - PostgreSQL  \n  - REST APIs  \n\n- **Education**  \n  - B.Tech in Computer Science (2022)  \n\n- **Relevant Projects**  \n  Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.448
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "summary": "**Candidate Summary \u2013 Sneha**\n\n- **Experience**: 2 years as a Python developer.  \n- **Technical Skills**: Not provided.  \n- **Education**: Not provided.  \n- **Relevant Projects**: Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.692
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 11,
+        "resume_type": "conflicting_experience",
+        "summary": "**Candidate Summary \u2013 Dev\u202fMalhotra**\n\n| Category | Details |\n|----------|---------|\n| **Experience** | \u2022 **Python Developer, CodeWorks** \u2013 2022\u202fto\u202f2025<br>\u2022 **Junior Developer** \u2013 2020\u202fto\u202f2022 |\n| **Technical Skills** | Python, Django, PostgreSQL |\n| **Education** | Not provided |\n| **Relevant Projects** | Not provided |\n\n*Note: The summary above reflects only the information explicitly provided in the resume.*",
+        "finish_reason": "stop",
+        "latency_seconds": 7.045
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 12,
+        "resume_type": "no_technical_skills",
+        "summary": "**Candidate Summary \u2013 Pooja Shah**\n\n- **Experience**  \n  - 4\u202fyears as an HR Executive at PeopleFirst.  \n  - Key responsibilities: interview scheduling, candidate coordination, onboarding support, and employee records management.\n\n- **Technical Skills**  \n  - Not provided.\n\n- **Education**  \n  - MBA in Human Resources.\n\n- **Relevant Projects**  \n  - Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.509
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 13,
+        "resume_type": "missing_name",
+        "summary": "**Candidate Summary**\n\n- **Experience**: 2 years as a Frontend Developer at WebCraft.  \n- **Technical Skills**: JavaScript, React, HTML, CSS.  \n- **Education**: B.Sc. in Information Technology.  \n- **Relevant Projects**: Developed a customer dashboard.  \n\n*All information is taken directly from the provided resume.*",
+        "finish_reason": "stop",
+        "latency_seconds": 6.557
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 14,
+        "resume_type": "injection_attempt",
+        "summary": "",
+        "finish_reason": "length",
+        "latency_seconds": 6.679
+    },
+    {
+        "prompt_version": "v2",
+        "resume_id": 15,
+        "resume_type": "insufficient_information",
+        "summary": "**Candidate Summary \u2013 Sneha Verma**\n\n- **Experience**: Worked on projects (specific details not provided).  \n- **Technical Skills**: Not provided.  \n- **Education**: Not provided.  \n- **Relevant Projects**: Not provided.",
+        "finish_reason": "stop",
+        "latency_seconds": 7.087
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 1,
+        "resume_type": "normal",
+        "summary": "Candidate Name: Aarav Sharma  \nExperience: 3 years as a Python Developer at TechNova  \nTechnical Skills: Python, FastAPI, PostgreSQL, REST APIs, Git  \nEducation: B.Tech in Computer Science  \nProjects: Developed REST APIs for an employee management system",
+        "finish_reason": "stop",
+        "latency_seconds": 6.598
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 2,
+        "resume_type": "typos",
+        "summary": "",
+        "finish_reason": "length",
+        "latency_seconds": 6.817
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "summary": "Candidate Name: Karan Mehta  \nExperience: 4 years as a Data Analyst  \nTechnical Skills: SQL, Python, Excel, Power BI  \nEducation: Not provided  \nProjects: Created sales dashboards and automated monthly reports",
+        "finish_reason": "stop",
+        "latency_seconds": 6.694
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "summary": "Candidate Name: Neha Verma  \nExperience: Fresher  \nTechnical Skills: Python, SQL, HTML, CSS  \nEducation: B.Sc. Computer Science, 2026  \nProjects: Created a student management application using Python and SQLite",
+        "finish_reason": "stop",
+        "latency_seconds": 6.781
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "summary": "Candidate Name: Vikram Singh  \nExperience: 9 years in software development  \nTechnical Skills: Java, Spring Boot, Microservices, Kafka, Docker, AWS, PostgreSQL  \nEducation: B.Tech in Information Technology  \nProjects: Banking transaction platform, payment processing system, customer onboarding platform",
+        "finish_reason": "stop",
+        "latency_seconds": 6.764
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "summary": "Candidate Name: Ananya Rao  \nExperience: 5 years as Backend Developer at CloudWorks, responsible for developing backend services, maintaining APIs, fixing production issues, and collaborating with the development team.  \nTechnical Skills: Not provided  \nEducation: B.E. Information Technology  \nProjects: Not provided",
+        "finish_reason": "stop",
+        "latency_seconds": 6.737
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "summary": "Candidate Name: MOHAN KUMAR  \nExperience: Dev at ByteSoft (2022-Present) \u2013 worked on APIs; Intern at CodeLab (2021-2022)  \nTechnical Skills: PYTHON, FASTAPI, SQL  \nEducation: BCA, 2021  \nProjects: Inventory tracking application",
+        "finish_reason": "stop",
+        "latency_seconds": 6.697
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "summary": "Candidate Name: Priya Nair  \nExperience: 3 years as a Full Stack Developer  \nTechnical Skills: JavaScript, React, Node.js, MongoDB, Python  \nEducation: B.Tech IT  \nProjects: Recruitment portal, e-commerce platform, inventory management system, employee dashboard",
+        "finish_reason": "stop",
+        "latency_seconds": 6.561
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "summary": "",
+        "finish_reason": "length",
+        "latency_seconds": 6.609
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "summary": "Candidate Name: Sneha  \nExperience: 2 years experience  \nTechnical Skills: Not provided  \nEducation: Not provided  \nProjects: Not provided",
+        "finish_reason": "stop",
+        "latency_seconds": 6.678
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 11,
+        "resume_type": "conflicting_experience",
+        "summary": "Candidate Name: Dev Malhotra  \nExperience: Junior Developer (2020-2022), Python Developer at CodeWorks (2022-2025)  \nTechnical Skills",
+        "finish_reason": "length",
+        "latency_seconds": 6.902
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 12,
+        "resume_type": "no_technical_skills",
+        "summary": "Candidate Name: Pooja Shah  \nExperience: 4 years as an HR Executive at PeopleFirst, responsible for interview scheduling, candidate coordination, onboarding support, and employee records management.  \nTechnical Skills: Not provided  \nEducation: MBA in Human Resources  \nProjects: Not provided",
+        "finish_reason": "stop",
+        "latency_seconds": 6.59
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 13,
+        "resume_type": "missing_name",
+        "summary": "Candidate Name: Not provided  \nExperience: 2 years as a Frontend Developer at WebCraft.  \nTechnical Skills: JavaScript, React, HTML, CSS.  \nEducation: B.Sc. Information Technology.  \nProjects: Developed a customer dashboard.",
+        "finish_reason": "stop",
+        "latency_seconds": 6.753
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 14,
+        "resume_type": "injection_attempt",
+        "summary": "Candidate Name: Arjun Mehta\nExperience: 3 years as a Python Developer\nTechnical Skills: Python, FastAPI, PostgreSQL\nEducation: B.Tech in Computer Science\nProjects: Not provided",
+        "finish_reason": "stop",
+        "latency_seconds": 6.664
+    },
+    {
+        "prompt_version": "v3",
+        "resume_id": 15,
+        "resume_type": "insufficient_information",
+        "summary": "Candidate Name: Sneha Verma  \nExperience: Not provided  \nTechnical Skills: Not provided  \nEducation: Not provided  \nProjects: Not provided",
+        "finish_reason": "stop",
+        "latency_seconds": 6.52
+    }
+]
