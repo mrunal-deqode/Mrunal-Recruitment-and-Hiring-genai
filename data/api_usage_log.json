@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2026-12-15T16:57:13.570801",
+        "model": "openai/gpt-oss-20b",
+        "input_tokens": 192,
+        "output_tokens": 203,
+        "total_tokens": 395,
+        "input_cost": 3.2640000000000006e-05,
+        "output_cost": 7.308e-05,
+        "total_cost": 0.00010572000000000001
+    },
+    {
+        "timestamp": "2026-12-15T17:04:55.404493",
+        "model": "openai/gpt-oss-20b",
+        "input_tokens": 192,
+        "output_tokens": 178,
+        "total_tokens": 370,
+        "input_cost": 3.2640000000000006e-05,
+        "output_cost": 6.408e-05,
+        "total_cost": 9.672000000000001e-05
+    },
+    {
+        "timestamp": "2026-12-15T18:09:27.215748",
+        "model": "openai/gpt-oss-20b",
+        "input_tokens": 192,
+        "output_tokens": 181,
+        "total_tokens": 373,
+        "input_cost": 3.2640000000000006e-05,
+        "output_cost": 6.516e-05,
+        "total_cost": 9.780000000000002e-05
+    }
+]

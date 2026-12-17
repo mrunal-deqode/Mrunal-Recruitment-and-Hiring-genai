@@ -1,0 +1,122 @@
+[
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 1,
+        "resume_type": "normal",
+        "summary": "**Candidate Summary \u2013 Aarav Sharma**\n\n- **Experience**: 3\u202fyears as a Python Developer at TechNova.  \n- **Technical Skills**: Python, FastAPI, PostgreSQL, REST APIs, Git.  \n- **Education**: B.Tech in Computer Science.  \n- **Relevant Projects**: Developed REST APIs for an employee management system."
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 2,
+        "resume_type": "typos",
+        "summary": "**Candidate Summary \u2013 Riya Patel**\n\n- **Experience**: 2 years as a Java developer.  \n- **Technical Skills**: Java, Spring Boot, MySQL, REST API.  \n- **Education**: B.E. in Computer Engineering.  \n- **Relevant Project**: Built an employee leave management system."
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "summary": "**Candidate Summary \u2013 Karan Mehta**\n\n- **Experience**: 4 years as a Data Analyst.  \n- **Technical Skills**: SQL, Python, Excel, Power\u202fBI.  \n- **Relevant Projects**: Created sales dashboards and automated monthly reports.  \n- **Education**: Not provided."
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "summary": ""
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "summary": "**Candidate Summary \u2013 Vikram\u202fSingh**\n\n- **Experience**: 9\u202fyears in software development  \n  - Roles held: Software Engineer \u2192 Senior Developer \u2192 Technical Lead  \n\n- **Technical Skills**:  \n  - Java, Spring\u202fBoot, Microservices, Kafka, Docker, AWS, PostgreSQL  \n\n- **Education**:  \n  - B.Tech in Information Technology  \n\n- **Relevant Projects**:  \n  - Banking transaction platform  \n  - Payment processing system  \n  - Customer onboarding platform  \n\n*All information is taken directly from the provided resume.*"
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "summary": "**Candidate Summary \u2013 Ananya Rao**\n\n- **Experience**  \n  - 5\u202fyears as a Backend Developer at CloudWorks.  \n  - Key responsibilities: developing backend services, maintaining APIs, resolving production issues, and collaborating with the development team.\n\n- **Technical Skills**  \n  - Not provided.\n\n- **Education**  \n  - B.E. in Information Technology.\n\n- **Relevant Projects**  \n  - Not provided."
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "summary": ""
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "summary": "**Candidate Summary \u2013 Priya Nair**\n\n- **Experience**: 3\u202fyears as a Full Stack Developer.  \n- **Technical Skills**: JavaScript, React, Node.js, MongoDB, Python.  \n- **Education**: B.Tech in Information Technology.  \n- **Relevant Projects**:  \n  - Recruitment portal  \n  - E\u2011commerce platform  \n  - Inventory management system  \n  - Employee dashboard  \n  (All projects involved frontend component development, backend API creation, and database integration.)"
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "summary": "**Candidate Summary \u2013 Rahul Joshi**\n\n| Category | Details |\n|----------|---------|\n| **Experience** | \u2022 **Python Developer** \u2013 DataBridge (2021\u202f\u2013\u202f2024)  <br>\u2022 **Software Engineer** \u2013 AppWorks (2023\u202f\u2013\u202f2025) |\n| **Technical Skills** | Python, Django, PostgreSQL, REST APIs |\n| **Education** | B.Tech in Computer Science, 2022 |\n| **Relevant Projects** | Not provided |\n\n*No additional information on projects or other qualifications was included in the resume.*"
+    },
+    {
+        "prompt_version": "zero_shot",
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "summary": "**Candidate Summary \u2013 Sneha**\n\n- **Experience**: 2 years as a Python developer.  \n- **Technical Skills**: Not provided.  \n- **Education**: Not provided.  \n- **Relevant Projects**: Not provided."
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 1,
+        "resume_type": "normal",
+        "summary": "Candidate Name: Aarav Sharma  \nExperience: 3 years as a Python Developer at TechNova  \nTechnical Skills: Python, FastAPI, PostgreSQL, REST APIs, Git  \nEducation: B.Tech in Computer Science  \nProjects: Developed REST APIs for an employee management system"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 2,
+        "resume_type": "typos",
+        "summary": "Candidate Name: Riya Patel  \nExperience: 2 years as a Java developer  \nTechnical Skills: Java, Spring Boot, MySQL, REST API  \nEducation: B.E. Computer Engineering  \nProjects: Built an employee leave management system"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 3,
+        "resume_type": "missing_education",
+        "summary": "Candidate Name: Karan Mehta  \nExperience: 4 years as a Data Analyst  \nTechnical Skills: SQL, Python, Excel, Power BI  \nEducation: Not provided  \nProjects: Created sales dashboards and automated monthly reports"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 4,
+        "resume_type": "fresher",
+        "summary": "Candidate Name: Neha Verma  \nExperience: Fresher  \nTechnical Skills: Python, SQL, HTML, CSS  \nEducation: B.Sc. Computer Science, 2026  \nProjects: Created a student management application using Python and SQLite"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 5,
+        "resume_type": "experienced",
+        "summary": "Candidate Name: Vikram Singh  \nExperience: 9 years in software development  \nTechnical Skills: Java, Spring Boot, Microservices, Kafka, Docker, AWS, PostgreSQL  \nEducation: B.Tech in Information Technology  \nProjects: Banking transaction platform, payment processing system, customer onboarding platform"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 6,
+        "resume_type": "missing_skills",
+        "summary": "Candidate Name: Ananya Rao  \nExperience: 5 years as a Backend Developer at CloudWorks  \nTechnical Skills: Not provided  \nEducation: B.E. Information Technology  \nProjects: Not provided"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 7,
+        "resume_type": "unusual_format",
+        "summary": "Candidate Name: Mohan Kumar  \nExperience: 2022\u2011Present as a Developer at ByteSoft; Intern at CodeLab (2021\u20112022)  \nTechnical Skills: Python, FastAPI, SQL  \nEducation: BCA, 2021  \nProjects: Inventory tracking application"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 8,
+        "resume_type": "multiple_projects",
+        "summary": "Candidate Name: Priya Nair  \nExperience: 3 years as a Full Stack Developer  \nTechnical Skills: JavaScript, React, Node.js, MongoDB, Python  \nEducation: B.Tech IT  \nProjects: Recruitment portal, e-commerce platform, inventory management system, employee dashboard (frontend components, backend APIs, and database integration)"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 9,
+        "resume_type": "inconsistent_dates",
+        "summary": "Candidate Name: Rahul Joshi  \nExperience: 2021-2024 as a Python Developer at DataBridge; 2023-2025 as a Software Engineer at AppWorks  \nTechnical Skills: Python, Django, PostgreSQL, REST APIs  \nEducation: B.Tech Computer Science, 2022  \nProjects: Not provided"
+    },
+    {
+        "prompt_version": "few_shot",
+        "resume_id": 10,
+        "resume_type": "very_short",
+        "summary": "Candidate Name: Sneha  \nExperience: 2 years as a Python developer  \nTechnical Skills: Python  \nEducation: Not provided  \nProjects: Not provided"
+    }
+]
