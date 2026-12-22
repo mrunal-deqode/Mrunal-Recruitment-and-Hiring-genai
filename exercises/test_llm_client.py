@@ -1,6 +1,10 @@
 from llm_client import LLMClient
 from pydantic import BaseModel
 import json
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 class ResumeSummary(BaseModel):
@@ -11,7 +15,8 @@ class ResumeSummary(BaseModel):
     projects: list[str]
 
 
-llm = LLMClient(provider="groq")
+provider = os.getenv("LLM_PROVIDER", "groq")
+llm = LLMClient(provider=provider)
 
 resume = """
 Aarav Sharma is a Python developer with 3 years of experience.
