@@ -39,3 +39,30 @@ Verify current official AWS regional pricing before deployment.
 
 The same token counts are assumed for all four estimates.
 Actual model usage may differ.
+
+## Monthly Spend Estimate
+
+| Monthly Requests | Groq GPT-OSS 20B | AWS Bedrock GPT-OSS 20B |
+| ---------------: | ---------------: | ----------------------: |
+|            1,000 |         $0.10140 |                $0.08221 |
+|            5,000 |         $0.50700 |                $0.41105 |
+|           10,000 |         $1.01400 |                $0.82210 |
+
+The estimates use measured average token usage of 192 input
+tokens and 191 output tokens per request.
+
+AWS Mumbai pricing is a working estimate and must be verified
+against official regional pricing before deployment.
+
+### If Monthly Usage Doubles
+
+If usage increases from 1,000 to 2,000 requests,
+the estimated token cost approximately doubles.
+
+Actions:
+
+1. Review token usage and request volume.
+2. Investigate unnecessary retries.
+3. Review model and provider pricing.
+4. Monitor the AWS budget alert.
+5. Reassess the monthly budget if usage remains higher.
