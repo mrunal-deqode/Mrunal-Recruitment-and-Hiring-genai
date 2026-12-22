@@ -60,5 +60,27 @@
         "input_cost": 3.2640000000000006e-05,
         "output_cost": 6.876e-05,
         "total_cost": 0.0001014
+    },
+    {
+        "timestamp": "2026-12-22T12:00:31.622018",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input_tokens": 192,
+        "output_tokens": 261,
+        "total_tokens": 453,
+        "input_cost": 3.2640000000000006e-05,
+        "output_cost": 9.396e-05,
+        "total_cost": 0.00012660000000000001
+    },
+    {
+        "timestamp": "2026-12-22T12:15:05.436983",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input_tokens": 192,
+        "output_tokens": 190,
+        "total_tokens": 382,
+        "input_cost": 3.2640000000000006e-05,
+        "output_cost": 6.84e-05,
+        "total_cost": 0.00010104
     }
 ]
